@@ -1,10 +1,12 @@
-# Last updated: 12/20/2026, 11:08:30 PM
+# Last updated: 12/22/2026, 10:35:38 AM
 1class Solution:
 2    def containsDuplicate(self, nums: list[int]) -> bool:
-3        arr = set()
-4        for x in nums:
-5            if x in arr:
-6                return True
-7            else:
-8                arr.add(x)
-9        return False
+3        elements = set()
+4
+5        for num in nums:
+6            if num in elements:
+7                return True
+8            else:
+9                elements.add(num)
+10        return False
+11        
